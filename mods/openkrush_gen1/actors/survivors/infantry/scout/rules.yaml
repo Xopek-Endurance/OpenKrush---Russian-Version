@@ -1,0 +1,25 @@
+survivors_infantry_scout:
+	Inherits@1: ^CoreInfantry
+	Inherits@2: ^CoreArmedSelf
+	Tooltip:
+		Name: Дозорный
+	Valued:
+		Cost: 50
+	Health:
+		HP: 500
+	Mobile:
+		Speed: 50
+	RevealsShroud:
+		Range: 6c0
+	TechLevelBuildable:
+		Prerequisites: survivors_infantry
+		BuildDuration: 100
+		Level: -1
+	OffsetsArmament:
+		MuzzlePalette:
+		Weapon: survivors_infantry_scout
+	Veterancy:
+		HealRates: 1,2
+		Experience: 500, 1000
+	VeterancyVoiced:
+		VoiceSets: survivors_infantry_scout

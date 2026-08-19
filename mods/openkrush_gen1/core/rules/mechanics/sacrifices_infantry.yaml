@@ -1,0 +1,6 @@
+^sacrifices_infantry:
+	Sacrificer:
+		RequiresCondition: !selfconstructing && !deconstructing
+		Produces: summoning
+	GrantExternalConditionToProduced:
+		Condition: produced

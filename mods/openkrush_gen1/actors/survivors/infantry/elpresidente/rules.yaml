@@ -1,0 +1,23 @@
+survivors_infantry_elpresidente:
+	Inherits@1: ^CoreInfantry
+	Inherits@2: ^CoreArmedSelf
+	Inherits@3: ^has_muzzle
+	Tooltip:
+		Name: Президент
+	Valued:
+		Cost: 450
+	Health:
+		HP: 600
+	Mobile:
+		Speed: 50
+	RevealsShroud:
+		Range: 5c0
+	-Sacrificable:
+	OffsetsArmament:
+		MuzzlePalette:
+		Weapon: survivors_infantry_elpresidente
+	Veterancy:
+		HealRates: 1,2
+		Experience: 500, 1000
+	VeterancyVoiced:
+		VoiceSets: SurvivorsVoice, SurvivorsVeteranVoice

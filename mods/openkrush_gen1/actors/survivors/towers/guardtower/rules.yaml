@@ -1,0 +1,25 @@
+survivors_tower_guardtower:
+	Inherits@1: ^CoreTower
+	Inherits@2: ^has_muzzle
+	Tooltip:
+		Name: Охрана
+	Valued:
+		Cost: 750
+	Health:
+		HP: 1500
+	TechLevelBuildable:
+		Prerequisites: survivors_towers
+		BuildDuration: 500
+		Level: 1
+	RevealsShroud:
+		Range: 10c0
+	OffsetsArmament:
+		MuzzlePalette:
+		Weapon: survivors_tower_guardtower
+		LocalOffset: 0,0,500
+	Turreted:
+		TurnSpeed: 80
+	AdvancedSelectionDecorations:
+		Offset: -1,-23
+	TechnicianRepairable:
+		Offset: 0,-15

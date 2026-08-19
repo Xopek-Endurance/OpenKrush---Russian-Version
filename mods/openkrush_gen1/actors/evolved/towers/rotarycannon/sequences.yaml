@@ -1,0 +1,26 @@
+evolved_tower_rotarycannon:
+	Inherits@muzzle: ^muzzle_16_directions
+	shoot: sprites.lvl|RotaryCannon.mobd
+		Length: 4
+		Tick: 40
+		Facings: -16
+		Offset: 0,-17
+	turret: sprites.lvl|RotaryCannon.mobd
+		Start: 64
+		Facings: -16
+		Offset: 0,-17
+	idle: sprites.lvl|RotaryCannon.mobd
+		Start: 80
+		Offset: 0,-17
+	make0: sprites.lvl|RotaryCannon.mobd
+		Start: 81
+		Offset: 0,-17
+	make1: sprites.lvl|RotaryCannon.mobd
+		Start: 82
+		Offset: 0,-17
+	make2: sprites.lvl|RotaryCannon.mobd
+		Start: 83
+		Offset: 0,-17
+	damaged-idle: actors/evolved/towers/rotarycannon/frames.png
+		Offset: 0,-17
+	icon: actors/evolved/towers/rotarycannon/icon.png

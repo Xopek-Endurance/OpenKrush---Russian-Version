@@ -1,0 +1,26 @@
+neutral_building_campfire:
+	Inherits: ^CoreDecoration
+	Tooltip:
+		Name: Костёр
+	Targetable:
+		TargetTypes: Ground
+	Health:
+		HP: 350
+	Building:
+		LocalCenterOffset: -500,-500,0
+	AdvancedSelectionDecorations:
+		Offset: 0,-10
+		Width: 16
+	HitShape:
+		Type: Rectangle
+			TopLeft: 0, 0
+			BottomRight: 1024, 1024
+		TargetableOffsets: -700,500,0 # Y,X,Z
+	Selectable:
+		Bounds: 512, 512, 480, 640
+	Explodes:
+		Weapon: breakWall
+		EmptyWeapon: breakWall
+		Offset: 500,500,0
+	FrozenOnDeath:
+		Duration: 10

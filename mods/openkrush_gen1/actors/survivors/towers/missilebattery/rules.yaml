@@ -1,0 +1,24 @@
+survivors_tower_missilebattery:
+	Inherits: ^CoreTower
+	Tooltip:
+		Name: Ракетная Батарея
+	Valued:
+		Cost: 1500
+	Health:
+		HP: 2000
+	TechLevelBuildable:
+		Prerequisites: survivors_towers
+		BuildDuration: 850
+		Level: 3
+	RevealsShroud:
+		Range: 10c0
+	OffsetsArmament:
+		MuzzlePalette:
+		Weapon: survivors_tower_missilebattery
+		LocalOffset: 0,0,500
+	Turreted:
+		TurnSpeed: 80
+	AdvancedSelectionDecorations:
+		Offset: -1,-16
+	TechnicianRepairable:
+		Offset: 0,-15

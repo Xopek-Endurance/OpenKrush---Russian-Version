@@ -1,0 +1,23 @@
+evolved_vehicle_derrick:
+	Inherits: ^oil_derrick
+	Tooltip:
+		Name: Передвижная Вышка
+	Valued:
+		Cost: 1000
+	Health:
+		HP: 4000
+	Mobile:
+		Speed: 40
+		TurnSpeed: 32
+	TechLevelBuildable:
+		Prerequisites: evolved_vehicles
+		BuildDuration: 500
+		Level: 0
+	RevealsShroud:
+		Range: 7c0
+	DeploysOnActor:
+		IntoActor: evolved_building_drillrig
+	AdvancedSelectionDecorations:
+		Offset: -2,3
+	Voiced:
+		VoiceSet: EvolvedVoice

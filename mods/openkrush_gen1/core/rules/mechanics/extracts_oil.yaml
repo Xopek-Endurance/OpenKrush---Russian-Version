@@ -1,0 +1,12 @@
+^extracts_oil:
+	WithIdleOverlay@Animation:
+        PauseOnCondition: !HasOil
+	Drillrig:
+	Dock:
+		RequiresCondition: !selfconstructing && !deconstructing
+	AttackNotification:
+		Notifications: DrillRigUnderAttack
+	GivesBuildableArea:
+		AreaTypes: defence
+	TooltipDescription:
+		Description: Извлекает нефть

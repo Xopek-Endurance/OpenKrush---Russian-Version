@@ -1,0 +1,24 @@
+evolved_vehicle_clanhallwagon:
+	Inherits: ^mobile_base
+	Tooltip:
+		Name: Телега с Палатой Кланов
+	Valued:
+		Cost: 1500
+	Health:
+		HP: 6000
+	Mobile:
+		Speed: 40
+		TurnSpeed: 20
+	TechLevelBuildable:
+		Prerequisites: evolved_vehicles
+		BuildDuration: 1000
+		Level: 3
+	RevealsShroud:
+		Range: 11c0
+	Transforms:
+		IntoActor: evolved_building_clanhall
+		TransformSounds: mute.slv|189.wav
+	AdvancedSelectionDecorations:
+		Offset: 0,-14
+	Voiced:
+		VoiceSet: EvolvedVoice

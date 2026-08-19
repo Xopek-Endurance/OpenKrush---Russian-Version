@@ -1,0 +1,9 @@
+colorpicker:
+	Inherits: bunker_vehicles_plasmatank
+	Mobile:
+		InitialFacing: 512
+	RenderSprites:
+		Image: bunker_vehicles_plasmatank
+		Palette: colorpicker
+	-TechLevelBuildable:
+	-MapEditorData:

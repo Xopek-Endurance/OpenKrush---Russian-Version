@@ -1,0 +1,7 @@
+evolved_vehicle_giantbeetle:
+	DefaultVariant: # TODO remove .aud as default from engine!
+	Voices:
+		Create: mute.slv|168.wav
+		Select: mute.slv|168.wav
+		Action: mute.slv|169.wav
+		Attack: mute.slv|169.wav

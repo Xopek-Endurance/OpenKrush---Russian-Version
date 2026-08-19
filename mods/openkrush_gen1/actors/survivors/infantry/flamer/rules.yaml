@@ -1,0 +1,25 @@
+survivors_infantry_flamer:
+	Inherits@1: ^CoreInfantry
+	Inherits@2: ^CoreArmedSelf
+	Tooltip:
+		Name: Огнемётчик
+	Valued:
+		Cost: 100
+	Health:
+		HP: 400
+	Mobile:
+		Speed: 50
+	RevealsShroud:
+		Range: 5c0
+	TechLevelBuildable:
+		Prerequisites: survivors_infantry
+		BuildDuration: 125
+		Level: 2
+	OffsetsArmament:
+		MuzzlePalette:
+		Weapon: survivors_infantry_flamer
+	Veterancy:
+		HealRates: 1,2
+		Experience: 2000, 3000
+	VeterancyVoiced:
+		VoiceSets: SurvivorsVoice, SurvivorsVeteranVoice

@@ -1,0 +1,15 @@
+evolved_wall_skeletalwall:
+	Inherits: ^CoreWall
+	Tooltip:
+		Name: Костяная Стена
+	Valued:
+		Cost: 200
+	Health:
+		HP: 2500
+	TechLevelBuildable:
+		BuildDuration: 150
+		Level: 2
+	WithWallSpriteBody:
+		Type: evolved_wall_skeletalwall
+	TechLevelBuildable:
+		Prerequisites: evolved_walls

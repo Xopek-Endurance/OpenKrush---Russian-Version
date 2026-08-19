@@ -1,0 +1,10 @@
+^oil_tanker:
+	Inherits: ^CoreVehicle
+	Tanker:
+	AttackNotification:
+		Notifications: TankerUnderAttack
+	IgnoreRallyPoint:
+	Selectable:
+		Priority: 15
+	TooltipDescription:
+		Description: Перевозит нефть

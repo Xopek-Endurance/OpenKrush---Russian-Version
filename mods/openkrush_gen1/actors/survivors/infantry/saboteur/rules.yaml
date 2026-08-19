@@ -1,0 +1,27 @@
+survivors_infantry_saboteur:
+	Inherits@1: ^CoreInfantry
+	Inherits@2: ^CoreArmedSelf
+	Inherits@3: ^has_muzzle
+	Inherits@4: ^saboteur
+	Tooltip:
+		Name: Диверсант
+	Valued:
+		Cost: 150
+	Health:
+		HP: 500
+	Mobile:
+		Speed: 60
+	RevealsShroud:
+		Range: 5c0
+	TechLevelBuildable:
+		Prerequisites: survivors_infantry
+		BuildDuration: 150
+		Level: 1
+	OffsetsArmament:
+		MuzzlePalette:
+		Weapon: survivors_infantry_saboteur
+	Veterancy:
+		HealRates: 1,2
+		Experience: 250, 500
+	VeterancyVoiced:
+		VoiceSets: SurvivorsVoice, SurvivorsVeteranVoice

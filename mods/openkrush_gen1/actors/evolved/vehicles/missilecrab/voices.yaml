@@ -1,0 +1,7 @@
+evolved_vehicle_missilecrab:
+	DefaultVariant: # TODO remove .aud as default from engine!
+	Voices:
+		Create: mute.slv|170.wav
+		Select: mute.slv|170.wav
+		Action: mute.slv|171.wav
+		Attack: mute.slv|171.wav

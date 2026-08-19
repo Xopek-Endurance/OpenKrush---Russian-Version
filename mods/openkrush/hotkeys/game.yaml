@@ -1,0 +1,19 @@
+CycleHarvesters:
+	Description: Cycle Tankers
+	Types: World
+	Contexts: Player, Spectator
+
+Research: X
+	Description: Research mode
+	Types: OrderGenerator
+	Contexts: Player
+
+Radar: V
+	Description: Toggle radar
+	Types: World
+	Contexts: Player
+
+Resources: N
+	Description: Toggle resources
+	Types: World
+	Contexts: Player

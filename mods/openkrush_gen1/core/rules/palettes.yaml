@@ -1,0 +1,20 @@
+^Palettes:
+	PaletteFromPng@openkrush:
+		Name: openkrush
+		Filename: core/rules/palette.png
+		CursorPalette: true
+	PlayerColorPalette@player:
+		BasePalette: openkrush
+		RemapIndex: 8, 9, 10, 11, 12, 13
+	ColorPickerPalette@colorpicker:
+		Name: colorpicker
+		BasePalette: openkrush
+		RemapIndex: 8, 9, 10, 11, 12, 13
+		AllowModifiers: false
+	PaletteFromPaletteWithAlpha@fog:
+		Name: fog
+		BasePalette: openkrush
+		Alpha: 0.5
+	PaletteFromPng@moveflash: # TODO replace this by openkrush
+		Name: moveflash
+		Filename: core/rules/palette.png

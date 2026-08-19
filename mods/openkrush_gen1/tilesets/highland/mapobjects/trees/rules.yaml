@@ -1,0 +1,150 @@
+highland_trees_1:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 50,0,0
+
+highland_trees_2:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 50,0,0
+
+highland_trees_3:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,200,0
+
+highland_trees_4:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 75,-300,0
+
+highland_trees_5:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,-100,0
+
+highland_trees_6:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,-50,0
+
+highland_trees_7:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: -75,200,0
+
+highland_trees_8:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,-0,0
+
+highland_trees_9:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,-150,0
+
+highland_trees_10:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,-200,0
+
+highland_trees_11:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: -50,-275,0
+
+highland_trees_12:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: -100,0,0
+
+highland_trees_13:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,150,0
+
+highland_trees_14:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,-75,0
+
+highland_trees_15:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: -75,-75,0
+
+highland_trees_16:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,-400,0
+
+highland_trees_17:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: -50,0,0
+
+highland_trees_18:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,100,0
+
+highland_trees_19:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 1,2
+		Footprint: =x
+		LocalCenterOffset: 0,0,0
+
+highland_trees_20:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 3,3
+		Footprint: === xxx xxx
+
+highland_trees_21:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 3,3
+		Footprint: === xxx xxx
+
+highland_trees_22:
+	Inherits: ^CoreDecoration
+	Building:
+		Dimensions: 3,3
+		Footprint: === xxx xxx

@@ -1,0 +1,46 @@
+survivors_building_machineshop:
+	Inherits@1: ^CoreBuilding
+	Inherits@2: ^produces_vehicles
+	Inherits@3: ^animated_building
+	Inherits@4: ^researchable
+	Tooltip:
+		Name: Мастерская
+	Valued:
+		Cost: 1500
+	Health:
+		HP: 4000
+	TechLevelBuildable:
+		Prerequisites: survivors_buildings
+		BuildDuration: 1000
+	SaboteurConquerable:
+		Population: 2
+	ProvidesPrerequisite:
+		Prerequisite: survivors_vehicles
+	ProvidesPrerequisite@base:
+		Prerequisite: survivors_base
+		RequiresCondition: !selfconstructing && !deconstructing
+	Building:
+		Dimensions: 4,4
+		Footprint: xxxx xxxx ==== ====
+	HitShape:
+		Type: Rectangle
+			TopLeft: -1024, -2048
+			BottomRight: 1024, 0
+		TargetableOffsets: 819,-512,0, 819,512,0, 2458,-512,0, 2458,512,0 # Y,X,Z - Y uses dark space magic. do NOT touch or kittens will die!
+	Selectable:
+		Bounds: 3072, 2048, 0, -1536
+	AdvancedSelectionDecorations:
+		Offset: -5,-9
+	Researchable:
+		Offset: 5,-123
+	TechnicianRepairable:
+		Offset: 10,-60
+	Exit:
+		SpawnOffset: -1c-330,0c60,500
+		ExitCell: -1,2
+		Facing: 300
+	RallyPoint:
+		Path: 0,3
+		LineWidth: 2
+		Image: survivors_rallypoint
+		FlagSequence: flag

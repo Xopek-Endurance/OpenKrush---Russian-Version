@@ -1,0 +1,20 @@
+survivors_aircraft_bomber:
+	Inherits@1: ^CoreAircraft
+	Inherits@2: ^superweapon_bomber
+	Tooltip:
+		Name: Бомбардировчик
+	TooltipDescription:
+		Description: Сбрасывает бомбу
+	Health:
+		HP: 1500
+	Aircraft:
+		Speed: 200
+		TurnSpeed: 12
+	RevealsShroud:
+		Range: 5c0
+		Type: CenterPosition
+	OffsetsArmament:
+		MuzzlePalette:
+		Weapon: survivors_aircraft_bomber
+	Voiced:
+		VoiceSet: survivors_aircraft_bomber

@@ -1,0 +1,15 @@
+survivors_wall_barricade:
+	Inherits: ^CoreWall
+	Tooltip:
+		Name: Баррикада
+	Valued:
+		Cost: 200
+	Health:
+		HP: 2500
+	TechLevelBuildable:
+		BuildDuration: 150
+		Level: 2
+	WithWallSpriteBody:
+		Type: survivors_wall_barricade
+	TechLevelBuildable:
+		Prerequisites: survivors_walls

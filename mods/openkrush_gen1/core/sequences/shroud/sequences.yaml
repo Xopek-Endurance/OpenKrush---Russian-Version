@@ -1,0 +1,9 @@
+shroud:
+	shroud: core/sequences/shroud/frames.png
+		Length: 16
+	fog: core/sequences/shroud/frames.png
+		Length: 16
+	shroudfull: core/sequences/shroud/frames.png
+		Start: 1
+	fogfull: core/sequences/shroud/frames.png
+		Start: 1

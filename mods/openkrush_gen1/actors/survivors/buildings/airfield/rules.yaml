@@ -1,0 +1,40 @@
+survivors_building_airfield:
+	Inherits@1: ^CoreBuilding
+	Inherits@2: ^grants_superweapon
+	Tooltip:
+		Name: Аэродром
+	Valued:
+		Cost: 2500
+	Health:
+		HP: 5000
+	TechLevelBuildable:
+		Prerequisites: survivors_buildings
+		BuildDuration: 1500
+		BuildLimit: 1
+		Level: 5
+	SaboteurConquerable:
+		Population: 2
+	ProvidesPrerequisite@base:
+		Prerequisite: survivors_base
+		RequiresCondition: !selfconstructing && !deconstructing
+	Building:
+		Dimensions: 4,4
+		Footprint: =xx= xxxx xxxx =xx=
+	HitShape:
+		Type: Rectangle
+			TopLeft: -1024, -2048
+			BottomRight: 1024, 1024
+		TargetableOffsets: -200,-512,0, -500,512,0, 819,-700,0, 700,300,0, 2300,-450,0, 2000,450,0 # Y,X,Z - Y uses dark space magic. do NOT touch or kittens will die!
+	Selectable:
+		Bounds: 3072, 3072, 0, -512
+	AdvancedAirstrikePower:
+		UnitType: survivors_aircraft_bomber
+		Description: Бомбардировщик «Илья Муромец»
+		IconImage: survivors_aircraft_bomber
+		Icon: icon
+		ChargeInterval: 7500
+		EndChargeSound: surv.slv|66.wav
+		IncomingSound: surv.slv|42.wav
+		LaunchSound: surv.slv|42.wav
+	AdvancedSelectionDecorations:
+		Offset: -2,0

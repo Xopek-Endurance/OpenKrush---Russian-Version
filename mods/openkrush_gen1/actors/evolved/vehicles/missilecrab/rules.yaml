@@ -1,0 +1,30 @@
+evolved_vehicle_missilecrab:
+	Inherits@1: ^CoreVehicle
+	Inherits@2: ^CoreTurret
+	Inherits@3: ^CoreHeavyVehicle
+	Tooltip:
+		Name: Ракетный Краб
+	Valued:
+		Cost: 1500
+	Health:
+		HP: 2500
+	Mobile:
+		Speed: 45
+		TurnSpeed: 32
+	TechLevelBuildable:
+		Prerequisites: evolved_beasts
+		BuildDuration: 1000
+		Level: 5
+	RevealsShroud:
+		Range: 7c0
+	Voiced:
+		VoiceSet: evolved_vehicle_missilecrab
+	OffsetsArmament:
+		MuzzlePalette:
+		Weapon: evolved_vehicle_missilecrab
+	Turreted:
+		TurnSpeed: 80
+	AdvancedSelectionDecorations:
+		Offset: 0,-3
+	Veterancy:
+		Experience: 3000, 4000
