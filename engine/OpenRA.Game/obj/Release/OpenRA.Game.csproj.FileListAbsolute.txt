@@ -1,0 +1,15 @@
+/home/buzz/OpenKrush-master/engine/bin/lua51.so
+/home/buzz/OpenKrush-master/engine/bin/Eluant.dll.config
+/home/buzz/OpenKrush-master/engine/bin/OpenRA.Game.deps.json
+/home/buzz/OpenKrush-master/engine/bin/OpenRA.Game.dll
+/home/buzz/OpenKrush-master/engine/bin/OpenRA.Game.pdb
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/OpenRA.Game.csproj.AssemblyReference.cache
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/OpenRA.Game.GeneratedMSBuildEditorConfig.editorconfig
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/OpenRA.Game.AssemblyInfoInputs.cache
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/OpenRA.Game.AssemblyInfo.cs
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/OpenRA.Game.csproj.CoreCompileInputs.cache
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/OpenRA.G.827FF194.Up2Date
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/OpenRA.Game.dll
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/refint/OpenRA.Game.dll
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/OpenRA.Game.pdb
+/home/buzz/OpenKrush-master/engine/OpenRA.Game/obj/Release/ref/OpenRA.Game.dll

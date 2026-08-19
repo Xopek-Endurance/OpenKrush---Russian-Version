@@ -1,0 +1,230 @@
+Container@LOCAL_PROFILE_PANEL:
+	Logic: LocalProfileLogic
+	Width: 270
+	Height: 100
+	Children:
+		Background@PROFILE_HEADER:
+			Width: PARENT_RIGHT
+			Height: 50
+			Background: dialog2
+			Children:
+				Label@PROFILE_NAME:
+					X: 10
+					Y: 5
+					Width: PARENT_RIGHT - 20
+					Height: 25
+					Font: MediumBold
+				Label@PROFILE_RANK:
+					X: 10
+					Y: 24
+					Width: PARENT_RIGHT - 20
+					Height: 25
+					Font: TinyBold
+				Button@DESTROY_KEY:
+					X: PARENT_RIGHT - 70
+					Y: 15
+					Width: 60
+					Height: 20
+					Font: TinyBold
+					Text: Выйти
+		Background@BADGES_CONTAINER:
+			Width: PARENT_RIGHT
+			Y: 48
+			Visible: false
+			Background: dialog3
+		Background@GENERATE_KEYS:
+			Width: PARENT_RIGHT
+			Height: PARENT_BOTTOM
+			Background: dialog2
+			Children:
+				Label@DESC_A:
+					Y: 5
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Подключитесь к форуму
+				Label@DESC_B:
+					Y: 21
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: к игрокам, присоединяйтесь к привату.
+				Label@DESC_C:
+					Y: 37
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: серверы для отображения информации.
+				Button@GENERATE_KEY:
+					X: (PARENT_RIGHT - WIDTH) / 2
+					Y: 70
+					Width: 240
+					Height: 20
+					Font: TinyBold
+					Text: Подключитесь форуму OpenRA
+		Background@GENERATING_KEYS:
+			Width: PARENT_RIGHT
+			Height: PARENT_BOTTOM
+			Background: dialog2
+			Children:
+				Label@DESC_A:
+					Y: 13
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Генерация пары ключей аутентификации.
+				Label@DESC_B:
+					Y: 29
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Это займет несколько секунд...
+				ProgressBar:
+					X: (PARENT_RIGHT - WIDTH) / 2
+					Y: 70
+					Width: 240
+					Height: 20
+					Indeterminate: true
+		Background@REGISTER_FINGERPRINT:
+			Width: PARENT_RIGHT
+			Height: PARENT_BOTTOM
+			Background: dialog2
+			Children:
+				Label@DESC_A:
+					Y: 2
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Ключ аутентификации скопирован в ваш 
+				Label@DESC_B:
+					Y: 18
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: буфер обмена. Добавьте его в польз. панель
+				Label@DESC_C:
+					Y: 34
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Затем на форуме нажмите «Продолжить».
+				Button@DELETE_KEY:
+					X: 15
+					Y: 70
+					Width: 70
+					Height: 20
+					Font: TinyBold
+					Text: Отмена
+				Button@CHECK_KEY:
+					X: 185
+					Y: 70
+					Width: 70
+					Height: 20
+					Font: TinyBold
+					Text: Продолжить
+		Background@CHECKING_FINGERPRINT:
+			Width: PARENT_RIGHT
+			Height: PARENT_BOTTOM
+			Background: dialog2
+			Children:
+				Label@DESC_A:
+					Y: 13
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Запрос данных учетной записи из
+				Label@DESC_B:
+					Y: 29
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Форум OpenRA...
+				ProgressBar:
+					X: (PARENT_RIGHT - WIDTH) / 2
+					Y: 70
+					Width: 240
+					Height: 20
+					Indeterminate: true
+		Background@FINGERPRINT_NOT_FOUND:
+			Width: PARENT_RIGHT
+			Height: PARENT_BOTTOM
+			Background: dialog2
+			Children:
+				Label@DESC_A:
+					Y: 13
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Ваш ключ аутентификации не подключен
+				Label@DESC_B:
+					Y: 29
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: на аккаунт форума OpenRA.
+				Button@FINGERPRINT_NOT_FOUND_CONTINUE:
+					X: 185
+					Y: 70
+					Width: 70
+					Height: 20
+					Font: TinyBold
+					Text: Назад
+		Background@CONNECTION_ERROR:
+			Width: PARENT_RIGHT
+			Height: PARENT_BOTTOM
+			Background: dialog2
+			Children:
+				Label@DESC_A:
+					Y: 13
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Не удалось подключиться к форому OpenRA.
+				Label@DESC_B:
+					Y: 29
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Small
+					Align: Center
+					Text: Проверьте подключение к интернету.
+				Button@CONNECTION_ERROR_RETRY:
+					X: 185
+					Y: 70
+					Width: 70
+					Height: 20
+					Font: TinyBold
+					Text: Retry
+
+Container@PLAYER_PROFILE_BADGES_INSERT:
+	Logic: PlayerProfileBadgesLogic
+	Width: PARENT_RIGHT
+	Height: 110
+	Children:
+		Container@BADGE_TEMPLATE:
+			Width: PARENT_RIGHT
+			Height: 25
+			Children:
+				Badge@ICON:
+					X: 6
+					Y: 1
+					Width: 24
+					Height: 24
+				Label@LABEL:
+					X: 36
+					Y: 2
+					Width: PARENT_RIGHT - 60
+					Height: 24
+					Font: Bold

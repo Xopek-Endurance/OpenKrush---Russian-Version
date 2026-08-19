@@ -1,0 +1,140 @@
+Background@KICK_CLIENT_DIALOG:
+	Width: PARENT_RIGHT
+	Height: PARENT_BOTTOM
+	Logic: KickClientLogic
+	Background: dialog3
+	Children:
+		Label@TITLE:
+			Y: 41
+			Width: PARENT_RIGHT
+			Height: 25
+			Font: Bold
+			Align: Center
+		Label@TEXTA:
+			Y: 68
+			Width: PARENT_RIGHT
+			Height: 25
+			Font: Regular
+			Align: Center
+			Text: You may also apply a temporary ban, preventing
+		Label@TEXTB:
+			Y: 86
+			Width: PARENT_RIGHT
+			Height: 25
+			Font: Regular
+			Align: Center
+			Text: не позволять им присоединиться к игре до конца.
+		Checkbox@PREVENT_REJOINING_CHECKBOX:
+			X: (PARENT_RIGHT - WIDTH) / 2
+			Y: 120
+			Width: 150
+			Height: 20
+			Text: Временный запрет
+		Button@OK_BUTTON:
+			X: (PARENT_RIGHT - WIDTH) / 2 + 75
+			Y: 155
+			Width: 120
+			Height: 25
+			Text: Выгнать
+			Font: Bold
+		Button@CANCEL_BUTTON:
+			X: (PARENT_RIGHT - WIDTH) / 2 - 75
+			Y: 155
+			Width: 120
+			Height: 25
+			Text: Отмена
+			Font: Bold
+
+Background@KICK_SPECTATORS_DIALOG:
+	Width: PARENT_RIGHT
+	Height: PARENT_BOTTOM
+	Logic: KickSpectatorsLogic
+	Background: dialog3
+	Children:
+		Label@TITLE:
+			Y: 41
+			Width: PARENT_RIGHT
+			Height: 25
+			Font: Bold
+			Align: Center
+			Text: Выгнать Наблюдателей
+		Label@TEXT:
+			Y: 86
+			Width: PARENT_RIGHT
+			Height: 25
+			Font: Regular
+			Align: Center
+		Button@OK_BUTTON:
+			X: (PARENT_RIGHT - WIDTH) / 2 + 75
+			Y: 155
+			Width: 120
+			Height: 25
+			Text: Да
+			Font: Bold
+		Button@CANCEL_BUTTON:
+			X: (PARENT_RIGHT - WIDTH) / 2 - 75
+			Y: 155
+			Width: 120
+			Height: 25
+			Text: Отмена
+			Font: Bold
+
+Background@FORCE_START_DIALOG:
+	Width: PARENT_RIGHT
+	Height: PARENT_BOTTOM
+	Background: dialog3
+	Children:
+		Label@TITLE:
+			Y: 41
+			Width: PARENT_RIGHT
+			Height: 25
+			Font: Bold
+			Align: Center
+			Text: Начать Игру?
+		Label@TEXTA:
+			Y: 68
+			Width: PARENT_RIGHT
+			Height: 25
+			Font: Regular
+			Align: Center
+			Text: Один или несколько игроков ещё не готовы.
+		Label@TEXTB:
+			Y: 86
+			Width: PARENT_RIGHT
+			Height: 25
+			Font: Regular
+			Align: Center
+			Text: Вы уверены, что хотите принудительно запустить игру?
+		Container@KICK_WARNING:
+			Width: PARENT_RIGHT
+			Children:
+				Label@KICK_WARNING_A:
+					X: 0
+					Y: 107
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Bold
+					Align: Center
+					Text: У одного или нескольких клиентов отсутствует выбранный параметр.
+				Label@KICK_WARNING_B:
+					X: 0
+					Y: 124
+					Width: PARENT_RIGHT
+					Height: 25
+					Font: Bold
+					Align: Center
+					Text: карта, и будет выкинут с сервера..
+		Button@OK_BUTTON:
+			X: (PARENT_RIGHT - WIDTH) / 2 + 75
+			Y: 155
+			Width: 120
+			Height: 25
+			Text: Старт
+			Font: Bold
+		Button@CANCEL_BUTTON:
+			X: (PARENT_RIGHT - WIDTH) / 2 - 75
+			Y: 155
+			Width: 120
+			Height: 25
+			Text: Отмена
+			Font: Bold

@@ -1,0 +1,137 @@
+Container@DEBUG_PANEL:
+	Logic: DebugMenuLogic
+	Y: 10
+	Width: PARENT_RIGHT
+	Height: PARENT_BOTTOM
+	Children:
+		Label@TITLE:
+			Y: 26
+			Font: Bold
+			Text: Debug Options
+			Align: Center
+			Width: PARENT_RIGHT
+		Checkbox@INSTANT_BUILD:
+			X: 45
+			Y: 45
+			Width: 200
+			Height: 20
+			Font: Regular
+			Text: Строить Мнгновенно
+		Checkbox@ENABLE_TECH:
+			X: 45
+			Y: 75
+			Width: 200
+			Height: 20
+			Font: Regular
+			Text: Строить Всё
+		Checkbox@BUILD_ANYWHERE:
+			X: 45
+			Y: 105
+			Width: 200
+			Height: 20
+			Font: Regular
+			Text: Строить Везде
+		Checkbox@UNLIMITED_POWER:
+			X: 290
+			Y: 45
+			Width: 200
+			Height: 20
+			Font: Regular
+			Text: Бесконечная Энергия
+		Checkbox@INSTANT_CHARGE:
+			X: 290
+			Y: 75
+			Width: 200
+			Height: 20
+			Font: Regular
+			Text: Бескон. Скорость Зарядки
+		Checkbox@DISABLE_VISIBILITY_CHECKS:
+			X: 290
+			Y: 105
+			Height: 20
+			Width: 200
+			Font: Regular
+			Text: Откл. Проверки Видимости
+		Button@GIVE_CASH:
+			X: 90
+			Y: 150
+			Width: 140
+			Height: 30
+			Font: Bold
+			Text: Дать $20,000
+		Button@GROW_RESOURCES:
+			X: 271
+			Y: 150
+			Width: 140
+			Height: 30
+			Font: Bold
+			Text: Вырастить Ресурсы
+		Button@GIVE_EXPLORATION:
+			X: 90
+			Y: 200
+			Width: 140
+			Height: 30
+			Font: Bold
+			Text: Очистить Покров
+		Button@RESET_EXPLORATION:
+			X: 271
+			Y: 200
+			Width: 140
+			Height: 30
+			Font: Bold
+			Text: Сбросить Покров
+		Label@VISUALIZATIONS_TITLE:
+			Y: 256
+			Font: Bold
+			Text: Изорбажения
+			Align: Center
+			Width: PARENT_RIGHT
+		Checkbox@SHOW_UNIT_PATHS:
+			X: 45
+			Y: 275
+			Width: 200
+			Height: 20
+			Font: Regular
+			Text: Показать Пути Войск
+		Checkbox@SHOW_CUSTOMTERRAIN_OVERLAY:
+			X: 45
+			Y: 305
+			Height: 20
+			Width: 200
+			Font: Regular
+			Text: Вкл. Польз. Ландшафт
+		Checkbox@SHOW_ACTOR_TAGS:
+			X: 45
+			Y: 335
+			Height: 20
+			Width: 200
+			Font: Regular
+			Text: Вкл. Теги Объектов
+		Checkbox@SHOW_COMBATOVERLAY:
+			X: 290
+			Y: 275
+			Height: 20
+			Width: 200
+			Font: Regular
+			Text: Вкл. Геометрию Боя
+		Checkbox@SHOW_GEOMETRY:
+			X: 290
+			Y: 305
+			Height: 20
+			Width: 200
+			Font: Regular
+			Text: Вкл. Ренд.-Геометрию
+		Checkbox@SHOW_TERRAIN_OVERLAY:
+			X: 290
+			Y: 335
+			Height: 20
+			Width: 200
+			Font: Regular
+			Text: Вкл. Ландш.-Геометрию
+		Checkbox@SHOW_SCREENMAP:
+			X: 290
+			Y: 365
+			Height: 20
+			Width: 200
+			Font: Regular
+			Text: Вкл. Карту Экрана

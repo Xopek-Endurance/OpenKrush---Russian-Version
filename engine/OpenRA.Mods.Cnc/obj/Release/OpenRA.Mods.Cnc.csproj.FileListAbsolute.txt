@@ -1,0 +1,13 @@
+/home/buzz/OpenKrush-master/engine/bin/OpenRA.Mods.Cnc.deps.json
+/home/buzz/OpenKrush-master/engine/bin/OpenRA.Mods.Cnc.dll
+/home/buzz/OpenKrush-master/engine/bin/OpenRA.Mods.Cnc.pdb
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/OpenRA.Mods.Cnc.csproj.AssemblyReference.cache
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/OpenRA.Mods.Cnc.GeneratedMSBuildEditorConfig.editorconfig
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/OpenRA.Mods.Cnc.AssemblyInfoInputs.cache
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/OpenRA.Mods.Cnc.AssemblyInfo.cs
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/OpenRA.Mods.Cnc.csproj.CoreCompileInputs.cache
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/OpenRA.M.3AEFA5F3.Up2Date
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/OpenRA.Mods.Cnc.dll
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/refint/OpenRA.Mods.Cnc.dll
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/OpenRA.Mods.Cnc.pdb
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.Cnc/obj/Release/ref/OpenRA.Mods.Cnc.dll

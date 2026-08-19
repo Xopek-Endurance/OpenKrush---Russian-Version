@@ -1,0 +1,13 @@
+/home/buzz/OpenKrush-master/engine/bin/OpenRA.Mods.D2k.deps.json
+/home/buzz/OpenKrush-master/engine/bin/OpenRA.Mods.D2k.dll
+/home/buzz/OpenKrush-master/engine/bin/OpenRA.Mods.D2k.pdb
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/OpenRA.Mods.D2k.csproj.AssemblyReference.cache
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/OpenRA.Mods.D2k.GeneratedMSBuildEditorConfig.editorconfig
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/OpenRA.Mods.D2k.AssemblyInfoInputs.cache
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/OpenRA.Mods.D2k.AssemblyInfo.cs
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/OpenRA.Mods.D2k.csproj.CoreCompileInputs.cache
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/OpenRA.M.33E5462D.Up2Date
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/OpenRA.Mods.D2k.dll
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/refint/OpenRA.Mods.D2k.dll
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/OpenRA.Mods.D2k.pdb
+/home/buzz/OpenKrush-master/engine/OpenRA.Mods.D2k/obj/Release/ref/OpenRA.Mods.D2k.dll
