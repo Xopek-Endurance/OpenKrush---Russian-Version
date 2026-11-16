@@ -4,7 +4,7 @@ evolved_vehicle_direwolf:
 	Inherits@3: ^CoreLightVehicle
 	Inherits@4: ^has_muzzle
 	Tooltip:
-		Name: Лютый Волк
+		Name: Матёрый Волк
 	Valued:
 		Cost: 200
 	Health:
